@@ -1,0 +1,162 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "currency": "USD",
+      "symbol": "$",
+      "locale": "en-US",
+      "taxRate": 0.08,
+      "taxLabel": "Sales Tax",
+      "denominations": [
+        { "value": 100,  "type": "bill", "label": "$100", "asset": "usd/100.png" },
+        { "value": 50,   "type": "bill", "label": "$50",  "asset": "usd/50.png" },
+        { "value": 20,   "type": "bill", "label": "$20",  "asset": "usd/20.png" },
+        { "value": 10,   "type": "bill", "label": "$10",  "asset": "usd/10.png" },
+        { "value": 5,    "type": "bill", "label": "$5",   "asset": "usd/5.png" },
+        { "value": 1,    "type": "bill", "label": "$1",   "asset": "usd/1.png" },
+        { "value": 0.25, "type": "coin", "label": "25¢",  "asset": "usd/coin_25.png" },
+        { "value": 0.10, "type": "coin", "label": "10¢",  "asset": "usd/coin_10.png" },
+        { "value": 0.05, "type": "coin", "label": "5¢",   "asset": "usd/coin_5.png" },
+        { "value": 0.01, "type": "coin", "label": "1¢",   "asset": "usd/coin_1.png" }
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "currency": "EUR",
+      "symbol": "€",
+      "locale": "de-DE",
+      "taxRate": 0.19,
+      "taxLabel": "MwSt. (19%)",
+      "denominations": [
+        { "value": 500,  "type": "bill", "label": "€500", "asset": "eur/500.png" },
+        { "value": 200,  "type": "bill", "label": "€200", "asset": "eur/200.png" },
+        { "value": 100,  "type": "bill", "label": "€100", "asset": "eur/100.png" },
+        { "value": 50,   "type": "bill", "label": "€50",  "asset": "eur/50.png" },
+        { "value": 20,   "type": "bill", "label": "€20",  "asset": "eur/20.png" },
+        { "value": 10,   "type": "bill", "label": "€10",  "asset": "eur/10.png" },
+        { "value": 5,    "type": "bill", "label": "€5",   "asset": "eur/5.png" },
+        { "value": 2,    "type": "coin", "label": "€2",   "asset": "eur/coin_2.png" },
+        { "value": 1,    "type": "coin", "label": "€1",   "asset": "eur/coin_1.png" },
+        { "value": 0.50, "type": "coin", "label": "50¢",  "asset": "eur/coin_50.png" },
+        { "value": 0.20, "type": "coin", "label": "20¢",  "asset": "eur/coin_20.png" },
+        { "value": 0.10, "type": "coin", "label": "10¢",  "asset": "eur/coin_10.png" },
+        { "value": 0.05, "type": "coin", "label": "5¢",   "asset": "eur/coin_5.png" },
+        { "value": 0.02, "type": "coin", "label": "2¢",   "asset": "eur/coin_2c.png" },
+        { "value": 0.01, "type": "coin", "label": "1¢",   "asset": "eur/coin_1c.png" }
+      ]
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "symbol": "£",
+      "locale": "en-GB",
+      "taxRate": 0.20,
+      "taxLabel": "VAT (20%)",
+      "denominations": [
+        { "value": 50,   "type": "bill", "label": "£50",  "asset": "gbp/50.png" },
+        { "value": 20,   "type": "bill", "label": "£20",  "asset": "gbp/20.png" },
+        { "value": 10,   "type": "bill", "label": "£10",  "asset": "gbp/10.png" },
+        { "value": 5,    "type": "bill", "label": "£5",   "asset": "gbp/5.png" },
+        { "value": 2,    "type": "coin", "label": "£2",   "asset": "gbp/coin_2.png" },
+        { "value": 1,    "type": "coin", "label": "£1",   "asset": "gbp/coin_1.png" },
+        { "value": 0.50, "type": "coin", "label": "50p",  "asset": "gbp/coin_50.png" },
+        { "value": 0.20, "type": "coin", "label": "20p",  "asset": "gbp/coin_20.png" },
+        { "value": 0.10, "type": "coin", "label": "10p",  "asset": "gbp/coin_10.png" },
+        { "value": 0.05, "type": "coin", "label": "5p",   "asset": "gbp/coin_5.png" },
+        { "value": 0.02, "type": "coin", "label": "2p",   "asset": "gbp/coin_2.png" },
+        { "value": 0.01, "type": "coin", "label": "1p",   "asset": "gbp/coin_1.png" }
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "currency": "CHF",
+      "symbol": "Fr.",
+      "locale": "de-CH",
+      "taxRate": 0.077,
+      "taxLabel": "MWST (7.7%)",
+      "denominations": [
+        { "value": 1000, "type": "bill", "label": "Fr.1000", "asset": "chf/1000.png" },
+        { "value": 200,  "type": "bill", "label": "Fr.200",  "asset": "chf/200.png" },
+        { "value": 100,  "type": "bill", "label": "Fr.100",  "asset": "chf/100.png" },
+        { "value": 50,   "type": "bill", "label": "Fr.50",   "asset": "chf/50.png" },
+        { "value": 20,   "type": "bill", "label": "Fr.20",   "asset": "chf/20.png" },
+        { "value": 10,   "type": "bill", "label": "Fr.10",   "asset": "chf/10.png" },
+        { "value": 5,    "type": "coin", "label": "Fr.5",    "asset": "chf/coin_5.png" },
+        { "value": 2,    "type": "coin", "label": "Fr.2",    "asset": "chf/coin_2.png" },
+        { "value": 1,    "type": "coin", "label": "Fr.1",    "asset": "chf/coin_1.png" },
+        { "value": 0.50, "type": "coin", "label": "50Rp",    "asset": "chf/coin_50.png" },
+        { "value": 0.20, "type": "coin", "label": "20Rp",    "asset": "chf/coin_20.png" },
+        { "value": 0.10, "type": "coin", "label": "10Rp",    "asset": "chf/coin_10.png" },
+        { "value": 0.05, "type": "coin", "label": "5Rp",     "asset": "chf/coin_5.png" }
+      ]
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "currency": "JPY",
+      "symbol": "¥",
+      "locale": "ja-JP",
+      "taxRate": 0.10,
+      "taxLabel": "消費税 (10%)",
+      "subunitFactor": 1,
+      "denominations": [
+        { "value": 10000, "type": "bill", "label": "¥10000", "asset": "jpy/10000.png" },
+        { "value": 5000,  "type": "bill", "label": "¥5000",  "asset": "jpy/5000.png" },
+        { "value": 1000,  "type": "bill", "label": "¥1000",  "asset": "jpy/1000.png" },
+        { "value": 500,   "type": "coin", "label": "¥500",   "asset": "jpy/coin_500.png" },
+        { "value": 100,   "type": "coin", "label": "¥100",   "asset": "jpy/coin_100.png" },
+        { "value": 50,    "type": "coin", "label": "¥50",    "asset": "jpy/coin_50.png" },
+        { "value": 10,    "type": "coin", "label": "¥10",    "asset": "jpy/coin_10.png" },
+        { "value": 5,     "type": "coin", "label": "¥5",     "asset": "jpy/coin_5.png" },
+        { "value": 1,     "type": "coin", "label": "¥1",     "asset": "jpy/coin_1.png" }
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "currency": "CAD",
+      "symbol": "CA$",
+      "locale": "en-CA",
+      "taxRate": 0.13,
+      "taxLabel": "HST (13%)",
+      "denominations": [
+        { "value": 100,  "type": "bill", "label": "$100", "asset": "cad/100.png" },
+        { "value": 50,   "type": "bill", "label": "$50",  "asset": "cad/50.png" },
+        { "value": 20,   "type": "bill", "label": "$20",  "asset": "cad/20.png" },
+        { "value": 10,   "type": "bill", "label": "$10",  "asset": "cad/10.png" },
+        { "value": 5,    "type": "bill", "label": "$5",   "asset": "cad/5.png" },
+        { "value": 2,    "type": "coin", "label": "$2",   "asset": "cad/coin_2.png" },
+        { "value": 1,    "type": "coin", "label": "$1",   "asset": "cad/coin_1.png" },
+        { "value": 0.25, "type": "coin", "label": "25¢",  "asset": "cad/coin_25.png" },
+        { "value": 0.10, "type": "coin", "label": "10¢",  "asset": "cad/coin_10.png" },
+        { "value": 0.05, "type": "coin", "label": "5¢",   "asset": "cad/coin_5.png" }
+      ]
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "currency": "AUD",
+      "symbol": "A$",
+      "locale": "en-AU",
+      "taxRate": 0.10,
+      "taxLabel": "GST (10%)",
+      "denominations": [
+        { "value": 100,  "type": "bill", "label": "$100", "asset": "aud/100.png" },
+        { "value": 50,   "type": "bill", "label": "$50",  "asset": "aud/50.png" },
+        { "value": 20,   "type": "bill", "label": "$20",  "asset": "aud/20.png" },
+        { "value": 10,   "type": "bill", "label": "$10",  "asset": "aud/10.png" },
+        { "value": 5,    "type": "bill", "label": "$5",   "asset": "aud/5.png" },
+        { "value": 2,    "type": "coin", "label": "$2",   "asset": "aud/coin_2.png" },
+        { "value": 1,    "type": "coin", "label": "$1",   "asset": "aud/coin_1.png" },
+        { "value": 0.50, "type": "coin", "label": "50¢",  "asset": "aud/coin_50.png" },
+        { "value": 0.20, "type": "coin", "label": "20¢",  "asset": "aud/coin_20.png" },
+        { "value": 0.10, "type": "coin", "label": "10¢",  "asset": "aud/coin_10.png" },
+        { "value": 0.05, "type": "coin", "label": "5¢",   "asset": "aud/coin_5.png" }
+      ]
+    }
+  ]
+}
